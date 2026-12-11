@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,22 +8,28 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-  <nav class="navbar navbar-expand-lg fixed-top navbar-light bg-white shadow-sm py-3">
+    <nav class="navbar navbar-expand-lg fixed-top navbar-light bg-white shadow-sm py-3">
         <div class="container">
             <a class="navbar-brand fw-bold fs-4" href="#">Mi Tienda- Online </a>
-       
+
             <div class="d-none d-md-flex w-50 mx-auto">
                 <input class="form-control me-2" type="search" placeholder="Buscar productos..." id="input-buscar">
                 <button class="btn btn-primary px-4" type="button" id="btn-buscar">Buscar</button>
             </div>
 
-         <div class="d-flex">
-                <button class="btn btn-light border position-relative d-flex align-items-center gap-2 px-3 py-2 shadow-sm btn-carrito">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
-                        <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l.84 4.479 9.144-.459L13.89 4H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+            <div class="d-flex">
+                <button
+                    class="btn btn-light border position-relative d-flex align-items-center gap-2 px-3 py-2 shadow-sm btn-carrito">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                        class="bi bi-cart3" viewBox="0 0 16 16">
+                        <path
+                            d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l.84 4.479 9.144-.459L13.89 4H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z" />
                     </svg>
-                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger border border-light" id="contador-carrito">
+                    <span
+                        class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger border border-light"
+                        id="contador-carrito">
                         0
                     </span>
                 </button>
@@ -32,7 +39,7 @@
 
     <main class="container" style="margin-top: 100px; padding-bottom: 50px;">
         <div class="row">
-        
+
             <aside class="col-12 col-lg-3 mb-4">
                 <div class="card border-0 shadow-sm p-4">
                     <h5 class="fw-bold mb-3">Filtros</h5>
@@ -53,16 +60,18 @@
 
             <section class="col-12 col-lg-9">
                 <div class="row g-4">
-                    
+
                     <div class="col-12 col-md-6 col-xl-4">
                         <div class="card h-100 border-0 shadow-sm card-producto">
                             <div class="caja-imagen">
-                                <img src="Imagen/Auriculares Inalámbricos.jpg" class="card-img-top p-3" alt="Auriculares">
+                                <img src="Imagen/Auriculares Inalámbricos.jpg" class="card-img-top p-3"
+                                    alt="Auriculares">
                             </div>
                             <div class="card-body d-flex flex-column">
                                 <h5 class="card-title fw-bold">Auriculares Inalámbricos</h5>
                                 <p class="fs-4 fw-bold text-success mb-3">S/ 65.00</p>
-                                <span class="badge bg-warning text-dark mb-3 align-self-start px-3 py-2">Últimas unidades</span>
+                                <span class="badge bg-warning text-dark mb-3 align-self-start px-3 py-2">Últimas
+                                    unidades</span>
                                 <button class="btn btn-primary mt-auto btn-agregar">Añadir al Carrito</button>
                             </div>
                         </div>
@@ -70,82 +79,50 @@
                     <div class="col-12 col-md-6 col-xl-4">
                         <div class="card h-100 border-0 shadow-sm card-producto">
                             <div class="caja-imagen">
-                                <img src="Imagen/Auriculares Inalámbricos.jpg" class="card-img-top p-3" alt="Auriculares">
+                                <img src="Imagen/Auriculares Inalámbricos.jpg" class="card-img-top p-3"
+                                    alt="Auriculares">
                             </div>
                             <div class="card-body d-flex flex-column">
                                 <h5 class="card-title fw-bold">Auriculares Inalámbricos</h5>
                                 <p class="fs-4 fw-bold text-success mb-3">S/ 65.00</p>
-                                <span class="badge bg-warning text-dark mb-3 align-self-start px-3 py-2">Últimas unidades</span>
+                                <span class="badge bg-warning text-dark mb-3 align-self-start px-3 py-2">Últimas
+                                    unidades</span>
                                 <button class="btn btn-primary mt-auto btn-agregar">Añadir al Carrito</button>
                             </div>
                         </div>
-                    </div><div class="col-12 col-md-6 col-xl-4">
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4">
                         <div class="card h-100 border-0 shadow-sm card-producto">
                             <div class="caja-imagen">
-                                <img src="Imagen/Auriculares Inalámbricos.jpg" class="card-img-top p-3" alt="Auriculares">
+                                <img src="Imagen/Auriculares Inalámbricos.jpg" class="card-img-top p-3"
+                                    alt="Auriculares">
                             </div>
                             <div class="card-body d-flex flex-column">
                                 <h5 class="card-title fw-bold">Auriculares Inalámbricos</h5>
                                 <p class="fs-4 fw-bold text-success mb-3">S/ 65.00</p>
-                                <span class="badge bg-warning text-dark mb-3 align-self-start px-3 py-2">Últimas unidades</span>
+                                <span class="badge bg-warning text-dark mb-3 align-self-start px-3 py-2">Últimas
+                                    unidades</span>
                                 <button class="btn btn-primary mt-auto btn-agregar">Añadir al Carrito</button>
                             </div>
                         </div>
-                    </div><div class="col-12 col-md-6 col-xl-4">
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4">
                         <div class="card h-100 border-0 shadow-sm card-producto">
                             <div class="caja-imagen">
-                                <img src="Imagen/Auriculares Inalámbricos.jpg" class="card-img-top p-3" alt="Auriculares">
+                                <img src="Imagen/Auriculares Inalámbricos.jpg" class="card-img-top p-3"
+                                    alt="Auriculares">
                             </div>
                             <div class="card-body d-flex flex-column">
                                 <h5 class="card-title fw-bold">Auriculares Inalámbricos</h5>
                                 <p class="fs-4 fw-bold text-success mb-3">S/ 65.00</p>
-                                <span class="badge bg-warning text-dark mb-3 align-self-start px-3 py-2">Últimas unidades</span>
+                                <span class="badge bg-warning text-dark mb-3 align-self-start px-3 py-2">Últimas
+                                    unidades</span>
                                 <button class="btn btn-primary mt-auto btn-agregar">Añadir al Carrito</button>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Tarjeta de Producto 2 -->
-                    <div class="col-12 col-md-6 col-xl-4">
-                        <div class="card h-100 border-0 shadow-sm card-producto">
-                            <div class="caja-imagen">
-                                <img src="Imagen/Reloj Deportivo.jpg" class="card-img-top p-3" alt="Reloj">
-                            </div>
-                            <div class="card-body d-flex flex-column">
-                                <h5 class="card-title fw-bold">Reloj Deportivo</h5>
-                                <p class="fs-4 fw-bold text-success mb-3">S/ 99.00</p>
-                                <span class="badge bg-success mb-3 align-self-start px-3 py-2">En Stock</span>
-                                <button class="btn btn-primary mt-auto btn-agregar">Añadir al Carrito</button>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Tarjeta de Producto 2 -->
-                    <div class="col-12 col-md-6 col-xl-4">
-                        <div class="card h-100 border-0 shadow-sm card-producto">
-                            <div class="caja-imagen">
-                                <img src="Imagen/Reloj Deportivo.jpg" class="card-img-top p-3" alt="Reloj">
-                            </div>
-                            <div class="card-body d-flex flex-column">
-                                <h5 class="card-title fw-bold">Reloj Deportivo</h5>
-                                <p class="fs-4 fw-bold text-success mb-3">S/ 99.00</p>
-                                <span class="badge bg-success mb-3 align-self-start px-3 py-2">En Stock</span>
-                                <button class="btn btn-primary mt-auto btn-agregar">Añadir al Carrito</button>
-                            </div>
-                        </div>
-                    </div><!-- Tarjeta de Producto 2 -->
-                    <div class="col-12 col-md-6 col-xl-4">
-                        <div class="card h-100 border-0 shadow-sm card-producto">
-                            <div class="caja-imagen">
-                                <img src="Imagen/Reloj Deportivo.jpg" class="card-img-top p-3" alt="Reloj">
-                            </div>
-                            <div class="card-body d-flex flex-column">
-                                <h5 class="card-title fw-bold">Reloj Deportivo</h5>
-                                <p class="fs-4 fw-bold text-success mb-3">S/ 99.00</p>
-                                <span class="badge bg-success mb-3 align-self-start px-3 py-2">En Stock</span>
-                                <button class="btn btn-primary mt-auto btn-agregar">Añadir al Carrito</button>
-                            </div>
-                        </div>
-                    </div><!-- Tarjeta de Producto 2 -->
+
                     <div class="col-12 col-md-6 col-xl-4">
                         <div class="card h-100 border-0 shadow-sm card-producto">
                             <div class="caja-imagen">
@@ -160,7 +137,47 @@
                         </div>
                     </div>
 
-                    <!-- Tarjeta de Producto 3 -->
+                    <div class="col-12 col-md-6 col-xl-4">
+                        <div class="card h-100 border-0 shadow-sm card-producto">
+                            <div class="caja-imagen">
+                                <img src="Imagen/Reloj Deportivo.jpg" class="card-img-top p-3" alt="Reloj">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Reloj Deportivo</h5>
+                                <p class="fs-4 fw-bold text-success mb-3">S/ 99.00</p>
+                                <span class="badge bg-success mb-3 align-self-start px-3 py-2">En Stock</span>
+                                <button class="btn btn-primary mt-auto btn-agregar">Añadir al Carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4">
+                        <div class="card h-100 border-0 shadow-sm card-producto">
+                            <div class="caja-imagen">
+                                <img src="Imagen/Reloj Deportivo.jpg" class="card-img-top p-3" alt="Reloj">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Reloj Deportivo</h5>
+                                <p class="fs-4 fw-bold text-success mb-3">S/ 99.00</p>
+                                <span class="badge bg-success mb-3 align-self-start px-3 py-2">En Stock</span>
+                                <button class="btn btn-primary mt-auto btn-agregar">Añadir al Carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4">
+                        <div class="card h-100 border-0 shadow-sm card-producto">
+                            <div class="caja-imagen">
+                                <img src="Imagen/Reloj Deportivo.jpg" class="card-img-top p-3" alt="Reloj">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Reloj Deportivo</h5>
+                                <p class="fs-4 fw-bold text-success mb-3">S/ 99.00</p>
+                                <span class="badge bg-success mb-3 align-self-start px-3 py-2">En Stock</span>
+                                <button class="btn btn-primary mt-auto btn-agregar">Añadir al Carrito</button>
+                            </div>
+                        </div>
+                    </div>
+
+
                     <div class="col-12 col-md-6 col-xl-4">
                         <div class="card h-100 border-0 shadow-sm card-producto">
                             <div class="caja-imagen">
@@ -177,7 +194,7 @@
                 </div>
             </section>
         </div>
-    </main>    
+    </main>
 </body>
 
 </html>
